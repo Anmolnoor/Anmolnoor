@@ -18,7 +18,7 @@
  
  :heart: Programming | :heart: Music | :heart: BodyBuilding 
  
-I'm a self-motivated computer science engineer with a keen interest in coding.
+I'm a self-motivated software developer with a keen interest in coding.
 
 **website:-** https://anmolnoor.github.io/website/
 
