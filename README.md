@@ -1,6 +1,6 @@
 # Anmol Noor
 
-Software engineer building developer tools, full-stack products, and systems that make software safer to ship.
+Software developer building developer tools, full-stack products, and systems that make software safer to ship.
 
 I like working where product engineering meets systems: turning ideas into useful software, understanding where it can fail, and improving the workflows around it. Lately, I’ve been building local-first coding agents and exploring how they can work independently while staying testable, governed, and under human control.
 

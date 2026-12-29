@@ -7,7 +7,7 @@
 
 # Hello <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px">, *About [Me](https://github.com/Anmolnoor)*:
 
-**I'm Computer Engineer with a keen interest in Coding.**
+**I'm a Software Developer with a keen interest in Coding.**
 
 <!-- - 🔭 I’m currently working at **[Dynamic Nexus Solutions](https://www.dynamicnexussolutions.com/)** -->
 
